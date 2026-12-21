@@ -8,7 +8,9 @@ HamLaunch is a lightweight Windows application manager for amateur radio station
 - Installed Google Chrome web apps are supported when configured with their app ID. Other browser web apps are not supported.
 
 ## Downloads
-Windows 10/11 x64. The first public beta will be available on the [Releases page](https://github.com/arsk4pro-cmd/HamLaunch/releases) after its build is verified.
+**[Download HamLaunch 1.0 Beta 1 (HamLaunch.exe)](https://github.com/arsk4pro-cmd/HamLaunch/releases/download/v1.0.0-beta.1/HamLaunch.exe)** — Windows 10/11 x64, standalone.
+
+See the [release notes](https://github.com/arsk4pro-cmd/HamLaunch/releases/tag/v1.0.0-beta.1) for compatibility and checksum information.
 
 ## Getting started
 Run HamLaunch.exe, open Settings, and browse to each program's executable. Enable automatic startup as desired. Use the tray icon to show or hide the control window.
